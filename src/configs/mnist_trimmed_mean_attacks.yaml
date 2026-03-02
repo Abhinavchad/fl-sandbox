@@ -1,0 +1,35 @@
+seed: 123
+device: "cuda"
+out_dir: "runs/mnist_trimmed_mean_attacks"
+
+dataset: "mnist"
+model: "auto"
+
+num_clients: 20
+clients_per_round: 10
+rounds: 10
+local_epochs: 1
+batch_size: 64
+lr: 0.01
+weight_decay: 0.0
+
+partition: "dirichlet"
+dirichlet_alpha: 0.5
+
+aggregator: "trimmed_mean"
+assumed_malicious: 3
+trimmed_mean_beta: 0.2   # trims 20% low and 20% high per coordinate
+
+malicious_frac: 0.3
+attack_pool: ["scaling", "signflip", "label_flip", "backdoor"]
+
+backdoor_target: 0
+backdoor_trigger: "corner_pixel"
+
+attack_params:
+  scaling: {min: 1.5, max: 3.0}
+  signflip: {min: 1.5, max: 3.0}
+  label_flip: {prob: 1.0}
+  backdoor: {poison_frac: 0.3, trigger_value: 1.0}
+
+detection_mode: "distance_top_f"

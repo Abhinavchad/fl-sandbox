@@ -1,0 +1,24 @@
+seed: 123
+device: "cuda"
+out_dir: "runs/mnist_mean"
+
+dataset: "mnist"
+model: "auto"
+
+num_clients: 20
+clients_per_round: 10
+rounds: 10
+local_epochs: 1
+batch_size: 64
+lr: 0.01
+weight_decay: 0.0
+
+partition: "dirichlet"
+dirichlet_alpha: 0.5
+
+aggregator: "mean"
+assumed_malicious: 0
+
+malicious_frac: 0.0
+attack_pool: []
+attack_params: {}

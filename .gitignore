@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+tester/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & outputs (do not commit)
+data/
+runs/
+
+# Common ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.png
+*.log
