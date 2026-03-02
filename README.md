@@ -16,18 +16,6 @@ benchmarking robust aggregation methods under adversarial conditions.
 
 ------------------------------------------------------------------------
 
-# Project Structure
-
-FL_SANDBOX/ │ ├── src/ │ ├── configs/ \# YAML experiment configs │ ├──
-data/ \# Dataset loading + partitioning │ ├── fl/ \# Server, Client,
-Aggregators, Attacks, Detector │ ├── models/ \# MNIST & CIFAR CNN models
-│ ├── utils/ \# Metrics, seed, tensor utilities │ ├── config.py │ └──
-main.py │ ├── tools/ │ └── plot_compare_acc.py │ ├── runs/ \#
-(Generated) experiment outputs (ignored in git) ├── data/ \# (Generated)
-dataset downloads (ignored in git) ├── requirements.txt └── README.md
-
-------------------------------------------------------------------------
-
 # Installation
 
 ## 1. Create Virtual Environment (Recommended)
